@@ -573,7 +573,15 @@ const projectlists_zh = [
       '【Excel 导出】openpyxl 多线体合并，3 Sheet，每料号 6 行明细（含 UPH/效率/换线损耗/实际工时/计划产出/计划数量）。',
       '技术栈：Python + Flask + DeepSeek-V4 + MySQL + openpyxl + DBUtils + Mem0 + pytest。'
     ],
-    pictures: []
+    pictures: [
+      require("@/static/project/smaio/1.jpg"),
+      require("@/static/project/smaio/2.jpg"),
+      require("@/static/project/smaio/3.jpg"),
+      require("@/static/project/smaio/4.jpg"),
+      require("@/static/project/smaio/5.jpg"),
+      require("@/static/project/smaio/6.jpg"),
+      require("@/static/project/smaio/7.jpg")
+    ]
   },
   {
     startTime: '2026.06',
@@ -626,7 +634,14 @@ const projectlists_zh = [
       '【Harness 六层架构】L1-L6 完整实现，Guardrail 双重护栏 + ContextCompactor 40% 触发 + AGENTS.md 持续防错。',
       '技术栈：Python + DeepSeek-V4/DeepSeek-OCR + openpyxl + Pillow + MySQL + tkinter + pytest + PyInstaller。'
     ],
-    pictures: []
+    pictures: [
+      require("@/static/project/slice/1.jpg"),
+      require("@/static/project/slice/2.jpg"),
+      require("@/static/project/slice/3.jpg"),
+      require("@/static/project/slice/4.jpg"),
+      require("@/static/project/slice/5.jpg"),
+      require("@/static/project/slice/6.jpg")
+    ]
   },
 
   {
@@ -785,7 +800,15 @@ const projectlists_zh = [
       '【监控报表】ECharts 看板：部门目标 vs 实际 vs GAP，按项目/部门/序列/时间段多维分析人天利用率。',
       '【数据权限】"大部门+小部门+项目"三元组行级权限，权限范围自动合并到前端筛选下拉。技术栈：ASP.NET MVC 5 + Dapper + MySQL + jqGrid + ECharts + LayUI。'
     ],
-    pictures: []
+    pictures: [
+      require("@/static/project/momvn/1.jpg"),
+      require("@/static/project/momvn/2.jpg"),
+      require("@/static/project/momvn/3.jpg"),
+      require("@/static/project/momvn/4.jpg"),
+      require("@/static/project/momvn/5.jpg"),
+      require("@/static/project/momvn/6.jpg"),
+      require("@/static/project/momvn/7.jpg")
+    ]
   },
 
   {
@@ -894,7 +917,9 @@ const projectlists_zh = [
       '【异常检测与告警】同产品 SN 下物料 SN 不一致自动标记异常，SMTP 邮件告警（含 CSV 附件），Excel 双 Sheet 输出（结果+异常）。',
       '技术栈：Python + OpenCV + ONNX Runtime + YOLOv8 + pylibdmtx + zxing-cpp + SQLAlchemy + MySQL + tkinter + PyInstaller。'
     ],
-    pictures: []
+    pictures: [
+      require("@/static/project/datamatrix/1.jpg")
+    ]
   },
 
   {
@@ -947,7 +972,10 @@ const projectlists_zh = [
       '【Station BOM】工位物料清单版本管理/对比/在线编辑（ZOffice），Excel 导入导出，模板下载。',
       '技术栈：ASP.NET MVC 5 + Dapper + EF6 + MySQL + Redis + Vue 3 + Element Plus + ECharts。'
     ],
-    pictures: []
+    pictures: [
+      require("@/static/project/u01eih/1.jpg"),
+      require("@/static/project/u01eih/2.jpg")
+    ]
   },
 
   {
@@ -1158,7 +1186,17 @@ const projectlists_zh = [
       '【变更描述】自动生成变更描述：加[位号]、删[位号]、数量变更 N→M、位号变更 [A,B]→[C,D]。',
       '技术栈：ASP.NET MVC 5 + Dapper + EF6 + MySQL + EPPlus + Layui + jQuery。'
     ],
-    pictures: []
+    pictures: [
+      require("@/static/project/bom/1.jpg"),
+      require("@/static/project/bom/2.jpg"),
+      require("@/static/project/bom/3.jpg"),
+      require("@/static/project/bom/4.jpg"),
+      require("@/static/project/bom/5.jpg"),
+      require("@/static/project/bom/6.jpg"),
+      require("@/static/project/bom/7.jpg"),
+      require("@/static/project/bom/8.jpg"),
+      require("@/static/project/bom/9.jpg")
+    ]
   },
 
   {
@@ -1212,7 +1250,12 @@ const projectlists_zh = [
       '【数据分析与报表】索赔趋势图、Top N 不良供应商/物料排名，导出流程明细表。',
       '技术栈：ASP.NET MVC 5 + Dapper + EF6 + MySQL + Layui + jQuery + ECharts。'
     ],
-    pictures: []
+    pictures: [
+      require("@/static/project/incoming/1.jpg"),
+      require("@/static/project/incoming/2.jpg"),
+      require("@/static/project/incoming/3.jpg"),
+      require("@/static/project/incoming/4.jpg")
+    ]
   },
 
   
@@ -1540,60 +1583,6 @@ const projectlists_zh = [
       require('@/static/project/skccar/9.png')
     ]
   },
- {
-    startTime: '2020.12',
-    duration: '6个月',
-    title: '全球数据货币交易所 - 数据采集系统',
-    company: '个人项目',
-    role: '个人',
-    teamSize: '1人',
-    summary: '实现多交易所数字资产数据采集、清洗与行情展示，为后续交易分析和图表可视化提供基础支撑。',
-    technologyStack: {
-      backend: 'Python, Websocket, C#, WebAPI',
-      frontend: '',
-      database: 'SQL Server, MongoDB, Redis',
-      devops: '',
-      integration: '交易所 API, VarN Proxy',
-      others: 'Pandas, Pillow, BeautifulSoup, PyPDF2'
-    },
-    businessContext: '加密货币领域交易量巨大、数据碎片化严重，构建统一采集平台可支撑自动化交易与可视化。',
-    painPoints: [
-      '交易所 API 协议各异，数据格式不统一，采集困难。',
-      '高频行情数据波动大，小时数据量可达数十亿，处理压力大。'
-    ],
-    challenges: [
-      '保证采集时序性、一致性与高可用性，避免丢包。',
-      '数据清洗与处理逻辑需支持动态字段与自定义规则。'
-    ],
-    solutions: [
-      '通过 WebSocket 长连接实时采集 Binance、Bitmex、FTX 等平台的所有交易对行情（现货/永续/期货）。',
-      '构建队列消费模型，分离采集与处理，使用 Redis 作中间缓冲，提升稳定性。',
-      '数据清洗模块进行唯一性校验、数值标准化、强平记录识别与交易对聚合。'
-    ],
-    impact: [
-      '多平台多类型行情可实时采集与展示，基础数据支撑后续算法交易模型训练。',
-      '系统长期稳定运行，支持分钟级、小时级聚合汇总。'
-    ],
-    outcomes: [
-      '覆盖 Binance, Bitmex, OKEX, FTX 等全球主流交易平台，实现全天候无中断采集。',
-      '已完成数据采集、清洗、汇总三个核心模块，后续计划集成图表可视化与回测系统。'
-    ],
-    details: [
-      '1. 对全球主流交易平台的交易对（现货、合约、永续）进行行情实时采集，支持秒级推送。',
-      '2. 采集数据通过消息队列异步处理，提升系统抗压能力与数据完整性。',
-      '3. 清洗模块实现唯一性校验与多维聚合（交易量、净成交、价格均值等）。',
-      '4. 汇总模块以小时维度统计每个交易对的成交数据，输出到 MongoDB 供后续使用。',
-      '5. 预留图表可视化模块接口，实现 Echarts/Kibana 方式对价格/深度走势等进行展示。'
-    ],
-    pictures: [
-      require("@/static/project/projectcoindata/1.png"),
-      require("@/static/project/projectcoindata/2.png"),
-      require("@/static/project/projectcoindata/3.png"),
-      require("@/static/project/projectcoindata/4.png"),
-      require("@/static/project/projectcoindata/5.png"),
-      require("@/static/project/projectcoindata/6.png")
-    ]
-  },
   {
     startTime: '2021.11',
     duration: '6个月',
@@ -1697,6 +1686,7 @@ const projectlists_zh = [
     pictures: []
   },
 
+
   {
     startTime: '2021.02',
     duration: '4个月', 
@@ -1753,6 +1743,61 @@ const projectlists_zh = [
       require("@/static/project/skcbus/9.png")
     ]
   },
+  {
+    startTime: '2020.12',
+    duration: '6个月',
+    title: '全球数据货币交易所 - 数据采集系统',
+    company: '个人项目',
+    role: '个人',
+    teamSize: '1人',
+    summary: '实现多交易所数字资产数据采集、清洗与行情展示，为后续交易分析和图表可视化提供基础支撑。',
+    technologyStack: {
+      backend: 'Python, Websocket, C#, WebAPI',
+      frontend: '',
+      database: 'SQL Server, MongoDB, Redis',
+      devops: '',
+      integration: '交易所 API, VarN Proxy',
+      others: 'Pandas, Pillow, BeautifulSoup, PyPDF2'
+    },
+    businessContext: '加密货币领域交易量巨大、数据碎片化严重，构建统一采集平台可支撑自动化交易与可视化。',
+    painPoints: [
+      '交易所 API 协议各异，数据格式不统一，采集困难。',
+      '高频行情数据波动大，小时数据量可达数十亿，处理压力大。'
+    ],
+    challenges: [
+      '保证采集时序性、一致性与高可用性，避免丢包。',
+      '数据清洗与处理逻辑需支持动态字段与自定义规则。'
+    ],
+    solutions: [
+      '通过 WebSocket 长连接实时采集 Binance、Bitmex、FTX 等平台的所有交易对行情（现货/永续/期货）。',
+      '构建队列消费模型，分离采集与处理，使用 Redis 作中间缓冲，提升稳定性。',
+      '数据清洗模块进行唯一性校验、数值标准化、强平记录识别与交易对聚合。'
+    ],
+    impact: [
+      '多平台多类型行情可实时采集与展示，基础数据支撑后续算法交易模型训练。',
+      '系统长期稳定运行，支持分钟级、小时级聚合汇总。'
+    ],
+    outcomes: [
+      '覆盖 Binance, Bitmex, OKEX, FTX 等全球主流交易平台，实现全天候无中断采集。',
+      '已完成数据采集、清洗、汇总三个核心模块，后续计划集成图表可视化与回测系统。'
+    ],
+    details: [
+      '1. 对全球主流交易平台的交易对（现货、合约、永续）进行行情实时采集，支持秒级推送。',
+      '2. 采集数据通过消息队列异步处理，提升系统抗压能力与数据完整性。',
+      '3. 清洗模块实现唯一性校验与多维聚合（交易量、净成交、价格均值等）。',
+      '4. 汇总模块以小时维度统计每个交易对的成交数据，输出到 MongoDB 供后续使用。',
+      '5. 预留图表可视化模块接口，实现 Echarts/Kibana 方式对价格/深度走势等进行展示。'
+    ],
+    pictures: [
+      require("@/static/project/projectcoindata/1.png"),
+      require("@/static/project/projectcoindata/2.png"),
+      require("@/static/project/projectcoindata/3.png"),
+      require("@/static/project/projectcoindata/4.png"),
+      require("@/static/project/projectcoindata/5.png"),
+      require("@/static/project/projectcoindata/6.png")
+    ]
+  },
+
 
   {
     startTime: '2020.11',
@@ -2133,7 +2178,15 @@ const projectlists_en = [
       '[Excel Export] openpyxl multi-line merge, 3 Sheets, 6 rows per material.',
       'Stack: Python + Flask + DeepSeek-V4 + MySQL + openpyxl + DBUtils + Mem0 + pytest.'
     ],
-    pictures: []
+    pictures: [
+      require("@/static/project/smaio/1.jpg"),
+      require("@/static/project/smaio/2.jpg"),
+      require("@/static/project/smaio/3.jpg"),
+      require("@/static/project/smaio/4.jpg"),
+      require("@/static/project/smaio/5.jpg"),
+      require("@/static/project/smaio/6.jpg"),
+      require("@/static/project/smaio/7.jpg")
+    ]
   },
   {
     startTime: '2026.06',
@@ -2186,7 +2239,14 @@ const projectlists_en = [
       '[Harness 6-Layer] L1-L6 full implementation, Guardrail + ContextCompactor 40% + AGENTS.md rules.',
       'Stack: Python + DeepSeek-V4/DeepSeek-OCR + openpyxl + Pillow + MySQL + tkinter + pytest + PyInstaller.'
     ],
-    pictures: []
+    pictures: [
+      require("@/static/project/slice/1.jpg"),
+      require("@/static/project/slice/2.jpg"),
+      require("@/static/project/slice/3.jpg"),
+      require("@/static/project/slice/4.jpg"),
+      require("@/static/project/slice/5.jpg"),
+      require("@/static/project/slice/6.jpg")
+    ]
   },
 
   {
@@ -2344,7 +2404,15 @@ const projectlists_en = [
       '[Dashboard] ECharts: dept target vs actual vs GAP, multi-dimension FTE utilization analysis.',
       '[Data Permission] Dept+Sub-dept+Project triple row-level permission. Stack: ASP.NET MVC 5 + Dapper + MySQL + jqGrid + ECharts + LayUI.'
     ],
-    pictures: []
+    pictures: [
+      require("@/static/project/momvn/1.jpg"),
+      require("@/static/project/momvn/2.jpg"),
+      require("@/static/project/momvn/3.jpg"),
+      require("@/static/project/momvn/4.jpg"),
+      require("@/static/project/momvn/5.jpg"),
+      require("@/static/project/momvn/6.jpg"),
+      require("@/static/project/momvn/7.jpg")
+    ]
   },
 
   {
@@ -2453,7 +2521,9 @@ const projectlists_en = [
       '[Anomaly Detection] Inconsistent material SN auto-tagged, SMTP email alert, Excel dual-Sheet output.',
       'Stack: Python + OpenCV + ONNX Runtime + YOLOv8 + pylibdmtx + zxing-cpp + SQLAlchemy + MySQL + tkinter + PyInstaller.'
     ],
-    pictures: []
+    pictures: [
+      require("@/static/project/datamatrix/1.jpg")
+    ]
   },
 
   {
@@ -2506,7 +2576,10 @@ const projectlists_en = [
       '[Station BOM] Workstation BOM version management/compare/online editing.',
       'Stack: ASP.NET MVC 5 + Dapper + EF6 + MySQL + Redis + Vue 3 + Element Plus + ECharts.'
     ],
-    pictures: []
+    pictures: [
+      require("@/static/project/u01eih/1.jpg"),
+      require("@/static/project/u01eih/2.jpg")
+    ]
   },
 
   {
@@ -2717,7 +2790,17 @@ const projectlists_en = [
       '[Change Description] Auto-generated change descriptions.',
       'Stack: ASP.NET MVC 5 + Dapper + EF6 + MySQL + EPPlus + Layui + jQuery.'
     ],
-    pictures: []
+    pictures: [
+      require("@/static/project/bom/1.jpg"),
+      require("@/static/project/bom/2.jpg"),
+      require("@/static/project/bom/3.jpg"),
+      require("@/static/project/bom/4.jpg"),
+      require("@/static/project/bom/5.jpg"),
+      require("@/static/project/bom/6.jpg"),
+      require("@/static/project/bom/7.jpg"),
+      require("@/static/project/bom/8.jpg"),
+      require("@/static/project/bom/9.jpg")
+    ]
   },
 
   {
@@ -2771,7 +2854,12 @@ const projectlists_en = [
       '[Data Analytics] Trend charts, Top N rankings, export reports.',
       'Stack: ASP.NET MVC 5 + Dapper + EF6 + MySQL + Layui + jQuery + ECharts.'
     ],
-    pictures: []
+    pictures: [
+      require("@/static/project/incoming/1.jpg"),
+      require("@/static/project/incoming/2.jpg"),
+      require("@/static/project/incoming/3.jpg"),
+      require("@/static/project/incoming/4.jpg")
+    ]
   },
 
   {
@@ -3095,60 +3183,6 @@ const projectlists_en = [
     ]
   },
   {
-    startTime: '2020.12',
-    duration: '6 months',
-    title: 'Global Cryptocurrency Exchange - Data Collection System',
-    company: 'Personal Project',
-    role: 'Individual',
-    teamSize: '1 person',
-    summary: 'Implemented multi-exchange digital asset data collection, cleaning, and market data display, providing fundamental support for subsequent trading analysis and chart visualization.',
-    technologyStack: {
-      backend: 'Python, Websocket, C#, WebAPI',
-      frontend: '',
-      database: 'SQL Server, MongoDB, Redis',
-      devops: '',
-      integration: 'Exchange API, VarN Proxy',
-      others: 'Pandas, Pillow, BeautifulSoup, PyPDF2'
-    },
-    businessContext: 'The cryptocurrency field has huge trading volumes and severe data fragmentation; building a unified collection platform can support automated trading and visualization.',
-    painPoints: [
-      'Exchange API protocols varied, data formats inconsistent, making collection difficult.',
-      'High-frequency market data fluctuated significantly, hourly data volume could reach billions, leading to high processing pressure.'
-    ],
-    challenges: [
-      'Ensuring collection timeliness, consistency, and high availability, avoiding packet loss.',
-      'Data cleaning and processing logic needed to support dynamic fields and custom rules.'
-    ],
-    solutions: [
-      'Real-time collection of all trading pair market data (spot/perpetual/futures) from platforms like Binance, Bitmex, FTX via WebSocket long connections.',
-      'Built a queue consumption model, separated collection and processing, used Redis as an intermediate buffer to improve stability.',
-      'Data cleaning module performed uniqueness validation, numerical standardization, forced liquidation record identification, and trading pair aggregation.'
-    ],
-    impact: [
-      'Multi-platform, multi-type market data could be collected and displayed in real-time, providing fundamental data for subsequent algorithmic trading model training.',
-      'System ran stably long-term, supporting minute-level and hourly aggregation.'
-    ],
-    outcomes: [
-      'Covered mainstream global exchanges like Binance, Bitmex, OKEX, FTX, achieving 24/7 uninterrupted collection.',
-      'Completed three core modules: data collection, cleaning, and aggregation, with future plans to integrate chart visualization and backtesting system.'
-    ],
-    details: [
-      '1. Real-time market data collection for trading pairs (spot, contract, perpetual) on mainstream global exchanges, supporting second-level push.',
-      '2. Collected data processed asynchronously via message queue, improving system resilience and data integrity.',
-      '3. Cleaning module implemented uniqueness validation and multi-dimensional aggregation (trading volume, net turnover, average price, etc.).',
-      '4. Aggregation module summarized transaction data for each trading pair on an hourly basis, outputting to MongoDB for subsequent use.',
-      '5. Reserved chart visualization module interface to display price/depth trends using Echarts/Kibana.'
-    ],
-    pictures: [
-      require("@/static/project/projectcoindata/1.png"),
-      require("@/static/project/projectcoindata/2.png"),
-      require("@/static/project/projectcoindata/3.png"),
-      require("@/static/project/projectcoindata/4.png"),
-      require("@/static/project/projectcoindata/5.png"),
-      require("@/static/project/projectcoindata/6.png")
-    ]
-  },
-  {
     startTime: '2021.11',
     duration: '6 months',
     title: 'SKC Fixed Asset Management System - Refactoring',
@@ -3250,6 +3284,7 @@ const projectlists_en = [
     ],
     pictures: []
   },
+
  
   {
     startTime: '2021.02',
@@ -3307,6 +3342,61 @@ const projectlists_en = [
       require("@/static/project/skcbus/9.png")
     ]
   },
+  {
+    startTime: '2020.12',
+    duration: '6 months',
+    title: 'Global Cryptocurrency Exchange - Data Collection System',
+    company: 'Personal Project',
+    role: 'Individual',
+    teamSize: '1 person',
+    summary: 'Implemented multi-exchange digital asset data collection, cleaning, and market data display, providing fundamental support for subsequent trading analysis and chart visualization.',
+    technologyStack: {
+      backend: 'Python, Websocket, C#, WebAPI',
+      frontend: '',
+      database: 'SQL Server, MongoDB, Redis',
+      devops: '',
+      integration: 'Exchange API, VarN Proxy',
+      others: 'Pandas, Pillow, BeautifulSoup, PyPDF2'
+    },
+    businessContext: 'The cryptocurrency field has huge trading volumes and severe data fragmentation; building a unified collection platform can support automated trading and visualization.',
+    painPoints: [
+      'Exchange API protocols varied, data formats inconsistent, making collection difficult.',
+      'High-frequency market data fluctuated significantly, hourly data volume could reach billions, leading to high processing pressure.'
+    ],
+    challenges: [
+      'Ensuring collection timeliness, consistency, and high availability, avoiding packet loss.',
+      'Data cleaning and processing logic needed to support dynamic fields and custom rules.'
+    ],
+    solutions: [
+      'Real-time collection of all trading pair market data (spot/perpetual/futures) from platforms like Binance, Bitmex, FTX via WebSocket long connections.',
+      'Built a queue consumption model, separated collection and processing, used Redis as an intermediate buffer to improve stability.',
+      'Data cleaning module performed uniqueness validation, numerical standardization, forced liquidation record identification, and trading pair aggregation.'
+    ],
+    impact: [
+      'Multi-platform, multi-type market data could be collected and displayed in real-time, providing fundamental data for subsequent algorithmic trading model training.',
+      'System ran stably long-term, supporting minute-level and hourly aggregation.'
+    ],
+    outcomes: [
+      'Covered mainstream global exchanges like Binance, Bitmex, OKEX, FTX, achieving 24/7 uninterrupted collection.',
+      'Completed three core modules: data collection, cleaning, and aggregation, with future plans to integrate chart visualization and backtesting system.'
+    ],
+    details: [
+      '1. Real-time market data collection for trading pairs (spot, contract, perpetual) on mainstream global exchanges, supporting second-level push.',
+      '2. Collected data processed asynchronously via message queue, improving system resilience and data integrity.',
+      '3. Cleaning module implemented uniqueness validation and multi-dimensional aggregation (trading volume, net turnover, average price, etc.).',
+      '4. Aggregation module summarized transaction data for each trading pair on an hourly basis, outputting to MongoDB for subsequent use.',
+      '5. Reserved chart visualization module interface to display price/depth trends using Echarts/Kibana.'
+    ],
+    pictures: [
+      require("@/static/project/projectcoindata/1.png"),
+      require("@/static/project/projectcoindata/2.png"),
+      require("@/static/project/projectcoindata/3.png"),
+      require("@/static/project/projectcoindata/4.png"),
+      require("@/static/project/projectcoindata/5.png"),
+      require("@/static/project/projectcoindata/6.png")
+    ]
+  },
+
  
   {
     startTime: '2020.11',

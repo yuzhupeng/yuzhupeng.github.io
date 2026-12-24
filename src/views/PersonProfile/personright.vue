@@ -115,29 +115,31 @@
         </div>
       </Card>
 
-      <BR />
+      <!-- 效果预览（无图时整块不渲染，避免空白卡片和多余间距） -->
+      <template v-if="item.pictures && item.pictures.length">
+        <BR />
 
-      <!-- 效果预览 -->
-      <Card class="project-card"
-            style="width: 100%">
-        <p slot="title">
-          <Icon type="ios-images-outline"></Icon>
-          {{ $t('projects.preview') }}
-        </p>
-        <div>
-          <el-row :gutter="20"
-                  class="preview-row">
-            <el-col :span="6"
-                    v-for="(img, i2) in item.pictures"
-                    :key="i2"
-                    class="preview-col">
-              <img class="preview-image"
-                   :src="img"
-                   @click="viewImg(img)" />
-            </el-col>
-          </el-row>
-        </div>
-      </Card>
+        <Card class="project-card"
+              style="width: 100%">
+          <p slot="title">
+            <Icon type="ios-images-outline"></Icon>
+            {{ $t('projects.preview') }}
+          </p>
+          <div>
+            <el-row :gutter="20"
+                    class="preview-row">
+              <el-col :span="6"
+                      v-for="(img, i2) in item.pictures"
+                      :key="i2"
+                      class="preview-col">
+                <img class="preview-image"
+                     :src="img"
+                     @click="viewImg(img)" />
+              </el-col>
+            </el-row>
+          </div>
+        </Card>
+      </template>
     </Timeline-item>
   </div>
 </template>
